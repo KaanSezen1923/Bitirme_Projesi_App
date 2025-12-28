@@ -54,8 +54,9 @@
           "microphonePermission": "Süt Sihirbazı sesinizi duymak için izin istiyor.",
           "speechRecognitionPermission": "Süt Sihirbazı konuşmanızı metne çevirmek için izin istiyor."
         }
-      ]
-  ],
+      ],
+      "expo-speech-recognition"
+    ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
